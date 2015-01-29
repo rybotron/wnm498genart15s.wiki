@@ -1,6 +1,15 @@
-## WNM 498 GenArt Assignment 1.2
+# WNM 498 GenArt Assignment
 
-Your first assignment is one of observation and research. Before you begin producing generative art, your task is to find professional examples and analyze them. Pick **two** pieces of interactive art from the list of following resources or pieces that you have discovered that meet the criteria for generative / interactive art we discussed in class:
+## Part 1 - Github Repository 
+Create a Github repository for this semester to store your homework and examples you collect.
+
+* The repository should be named **wnm498genart15s**
+* Create a **readme.md** file with a detailed explanation of what the repository is being used for as well as a link to the class repository.
+* Create a folder inside of the repository named **week01**
+
+
+## Part 2 - Research & Analysis
+This assignment is one of observation and research. Before you begin producing generative art, your task is to find professional examples and analyze them. Pick **two** pieces of interactive art from the list of following resources or pieces that you have discovered that meet the criteria for generative / interactive art we discussed in class:
 
 * [Creative Applications](http://www.creativeapplications.net/)
 * [The Creators Project](http://thecreatorsproject.vice.com/en_us)
