@@ -1,6 +1,7 @@
 # WNM 498 GenArt Assignment
 
-Research & Analysis
+## Research & Analysis
+
 This assignment is one of observation and research. Before you begin producing generative art, your task is to find professional examples and analyze them. Pick **two** pieces of interactive art from the list of following resources or pieces that you have discovered that meet the criteria for generative / interactive art we discussed in class:
 
 * [Creative Applications](http://www.creativeapplications.net/)
