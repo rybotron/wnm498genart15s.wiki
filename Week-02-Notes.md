@@ -59,6 +59,17 @@ Firefox OS development
  * p5.sound.js
  * p5.dom.js
 
+You can also reference the `p5.js` file hosted online.  All versions of p5.js are stored in a **CDN ("Content Delivery Network")**.  You can see a history of these versions here: [p5.js CDN](http://cdnjs.com/libraries/p5.js/).  In this case you can simply say:
+
+```
+    <script src="http://cdnjs.cloudflare.com/ajax/libs/p5.js/VERSION_NUMBER/p5.min.js"></script>
+```
+
+For example:
+```
+    <script src="http://cdnjs.cloudflare.com/ajax/libs/p5.js/0.2.2/p5.min.js"></script>
+```
+
 ### HTML Setup
 
     <!DOCTYPE html> 
