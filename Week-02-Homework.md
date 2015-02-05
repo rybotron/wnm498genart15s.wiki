@@ -4,8 +4,13 @@
 For this assignment, you will create an illustration using p5.js. First, experiment with the canvas size and color till you find your desired look and feel. It must be larger than 400 x 400 pixels. It can be an animal, a cartoon character, a self portrait, etc. Utilize some p5.js drawing methods, such as 2D primitives, Bezier curves, Vertices, Stroke, and Fill. Position objects and rotate using push() and pop();
 ### Purpose
 To explore the p5.js canvas drawing tools and methods.
-Submission Guidelines
-We will cover how to upload your files to Github in the next session.
+### Submission Guidelines
+Name your folder lastname_week02 all lower case. Then include:
+ 
+`berkey_week02/index.html`
+
+`berkey_week02/js/main.js`
+
 ### Grading
 * **A** - Complete drawing and demonstrates advanced knowledge of p5.js drawing API
 * **B** - Complete drawing and demonstrates basic knowledge of p5.js drawing API
