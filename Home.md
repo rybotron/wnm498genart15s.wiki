@@ -2,6 +2,7 @@
 
 ### Lecture Notes
 * [Week 01 Notes](https://github.com/rybotron/wnm498genart15s/wiki/Week-01-Notes)
+* [Week 02 Notes](https://github.com/rybotron/wnm498genart15s/wiki/Week-02-Notes)
 
 ### Homework
 * [Week 01 Homework](https://github.com/rybotron/wnm498genart15s/wiki/Week-01-Homework)
