@@ -26,3 +26,4 @@ Name your folder lastname_week02 all lower case. Then include:
 * [Ryan Berkey](http://rybotron.github.io/wnm498genart15s/)
 * [Arie Huang](http://rybotron.github.io/wnm498genart15s/week02/homework/huang_week02/)
 * [Kelly Kim](http://rybotron.github.io/wnm498genart15s/week02/homework/kim_week02/)
+* [Neil](http://rybotron.github.io/wnm498genart15s/week02/homework/neil_week02/)
