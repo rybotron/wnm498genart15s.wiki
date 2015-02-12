@@ -24,3 +24,4 @@ Name your folder lastname_week02 all lower case. Then include:
 
 ### Homework Links
 * [Ryan Berkey](http://rybotron.github.io/wnm498genart15s/)
+* [Arie Huang](http://rybotron.github.io/wnm498genart15s/week02/homework/huang_week02/)
