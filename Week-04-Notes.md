@@ -1,5 +1,6 @@
 ## Resources 
 * [JS Objects in Detail](http://javascriptissexy.com/javascript-objects-in-detail/)
+* [JS Prototype in Plain Detailed Language](http://javascriptissexy.com/javascript-prototype-in-plain-detailed-language/)
 * [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 ## p5 Quick Tips
