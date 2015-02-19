@@ -1,3 +1,7 @@
+## Inspiration 
+* [Rome](http://www.ro.me)
+* [Wildflower](http://wildflower.resn.co.nz)
+* [Autumn](http://oos.moxiecode.com/js_webgl/autumn/)
 ## Resources 
 * [JS Objects in Detail](http://javascriptissexy.com/javascript-objects-in-detail/)
 * [JS Prototype in Plain Detailed Language](http://javascriptissexy.com/javascript-prototype-in-plain-detailed-language/)
