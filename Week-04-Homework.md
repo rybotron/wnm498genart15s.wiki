@@ -1,8 +1,10 @@
 # Analyze, hack, & remix
 
 ## Part 1. Reading
-Read chapter 2 of the [Nature of Code](http://natureofcode.com/book/chapter-2-forces/) or watch the [videos](https://vimeo.com/channels/natureofcode) and study the [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction).
+Read the Introduction of the [Nature of Code](http://natureofcode.com/book/introduction/) or watch the [videos](https://vimeo.com/channels/natureofcode) and study the [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction).
 This week's homework is inspired by NYU's creative JavaScript class. For this assignment you will be reinterpreting an interactive JavaScript piece you’ve found online.
+
+**Keep in mind the Nature of Code examples in the book are written for Processing using the Java programming language not JavaScript, which we are using in class. The syntax is very similar so be sure to use the [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction).**
 
 ## Part 2. Coding
 Find a JavaScript project/piece online that you like, choose some part of it to reinterpret/reproduce with p5.js. This does not need to be an exact replica, but rather, think of it like pulling out some chunk, breaking it down, and using it as the basis for creating your own sketch. **Use at least one class(prototype) in your code.**
