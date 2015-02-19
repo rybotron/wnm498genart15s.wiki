@@ -1,4 +1,5 @@
 ## Resources 
+* [JS Objects in Detail](http://javascriptissexy.com/javascript-objects-in-detail/)
 * [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 ## p5 Quick Tips
