@@ -1,7 +1,7 @@
 ## Visualizing Sound
 
 ## Part 1. Reading
-Read chapter 1 of the [Nature of Code](http://natureofcode.com/book/) or watch the [videos](https://vimeo.com/channels/natureofcode) and study the [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction).
+Read chapter 1 Vectors of the [Nature of Code](http://natureofcode.com/book/chapter-1-vectors/) or watch the [videos](https://vimeo.com/channels/natureofcode) and study the [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction).
 
 ## Part 2. Coding
 For this assignment you will be visualizing a piece of music using p5.js. This is a two part assignment that we will continue to develop next week in class and homework. Before start writing code, listen to the track multiple times being mindful of dynamics, instrumentation, and structure of the song. Then translate what you hear to the screen using p5.js and p5.sound.js.
