@@ -24,6 +24,8 @@ audioReactiveThingy[1].draw();
 
 ### Reference
 * [p5.js learn](http://p5js.org/learn/) See the Sound section
+* [Plaid Tether](http://tether.plaid.co.uk)
+* [Patatap](http://www.patatap.com)
 
 ### Homework Links
 * Your name and link to your project here
