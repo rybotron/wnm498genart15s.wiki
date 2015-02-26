@@ -18,7 +18,7 @@ audioReactiveThingy[1].update( amplitude );
 audioReactiveThingy[1].draw();
 ```
 * Use the amplitude or FFT frequencies to affect different instances of objects created from your class
-* Use probability/non-uniform distributions to change properties of your animations i.e. color, size, position, rotation, etc
+* Use probability / non-uniform distributions to change properties of your animations i.e. color, size, position, rotation, etc
 * Upload to the repo a completed p5.js visualization with audio
 * In that folder include your animation and code plan as a formatted .md markdown file.
 
