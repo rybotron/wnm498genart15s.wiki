@@ -9,18 +9,18 @@ For this assignment you will be visualizing a piece of music using p5.js. This i
 While you are listening create a plan for the animation. Sketch out ideas and jot them down into a google doc that explain the shapes, movement, and code that comes to mind. Include timecode from the song such as "00:25 Big change in the song bring in new color and use oscillation to animate stroked vertex paths around a circle"
 
 ### Specs for animation
-* Choose a song you would like to visualize
-* Use at least one class to create instances new objects, for example:
+1. Choose a song you would like to visualize
+2. Use at least one class to create instances new objects, for example:
 ```
 var audioReactiveThings = [];
 audioReactiveThingy.push( new AudioReactiveThing );
 audioReactiveThingy[1].update( amplitude );
 audioReactiveThingy[1].draw();
 ```
-* Use the amplitude or FFT frequencies to affect different instances of objects created from your class
-* Use probability / non-uniform distributions to change properties of your animations i.e. color, size, position, rotation, etc
-* Upload to the repo a completed p5.js visualization with audio
-* In that folder include your animation and code plan as a formatted .md markdown file.
+3. Use the amplitude or FFT frequencies to affect different instances of objects created from your class
+4. Use probability / non-uniform distributions to change properties of your animations i.e. color, size, position, rotation, etc
+5. Upload to the repo a completed p5.js visualization with audio
+6. In that folder include your animation and code plan as a formatted .md markdown file.
 
 ### Reference
 * [p5.js learn](http://p5js.org/learn/) See the Sound section
