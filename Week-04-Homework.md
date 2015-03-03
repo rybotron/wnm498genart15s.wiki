@@ -70,3 +70,4 @@ Some places to start looking:
 * Add your your name and the link to your sketch as well as a link the piece remixed
 *David Eyolfson [Plink](http://labs.dinahmoe.com/plink/ "Plink") 
 * Neil's [UFO](http://rybotron.github.io/wnm498genart15s/week04/homework/neil_week04/) inspired by [Circle Game](http://sysach.com/circle-game/)
+* Kelly Kim (http://rybotron.github.io/wnm498genart15s/week04/homework/kelly_week04/)
