@@ -4,11 +4,11 @@
 Read parts 2.1 up to 2.6 of the [Nature of Code](http://natureofcode.com/book/chapter-2-forces/) or watch the [videos](https://vimeo.com/channels/natureofcode) and study the [p5.js examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/introduction).
 
 ## Part 2. Coding
-For this assignment you will be visualizing a piece of music using p5.js. This is part two of a two part assignment that is continuing from week 05. This week you will be implementing and improving upon the ideas you brainstormed and sketched out as well as creating scenes for specific moments in the song. Focus on making the elements move or swing with the music, not only reacting to the amplitude or volume of the song. See week 05 example 08 and week 06 example 06. 
+For this assignment you will be visualizing a piece of music using p5.js. This is part two of a two part assignment that is continuing from week 05. This week you will be implementing and improving upon the ideas you brainstormed and sketched out as well as creating scenes for specific moments in the song. Focus on making the elements move or swing with the music, not only reacting to the amplitude or volume of the song. See week 05 and 06 examples for inspiration.
 
 Trigger scenes using conditional if/else or switch statements comparing the sound.currentTime(), mouse / keyboard / touch input, random or noise, or amplitude of the song. See the week 06 examples 07 and 08.
 
-Also, utilize the techniques learned from chapter 3 of the Nature of Code in at least one of your animations. It can be simple harmonic oscillation to move your elements in an arced or circular path or use atan2 or heading in p5.js to make elements look in the direction of another element or the mouse, etc.
+Also, utilize the techniques learned from chapter 1 of the Nature of Code to move and position your elements on screen using vectors.
 
 Lastly, add color to your elements and background that fit mood and vibe of the song.
 
