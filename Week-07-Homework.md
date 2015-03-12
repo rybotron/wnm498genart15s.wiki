@@ -45,6 +45,10 @@ The sun is shining, the flowers are blooming, snow is melting and it’s dayligh
  * Dependencies and libraries you used to create the project as well as links 
  * Cite all sources
 * Start coding!
+ * **You must utilize** 
+    * Class(es)
+    * Vectors for movement & positioning
+    * Force(s)
 
 ## Homework Links
 * Add the link to your repo here.
