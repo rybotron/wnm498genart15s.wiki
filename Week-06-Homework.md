@@ -26,3 +26,4 @@ Lastly, add color to your elements and background that fit mood and vibe of the 
 
 ### Homework Links
 * Add a link to your homework
+* [Neil's Electric Sun](http://rybotron.github.io/wnm498genart15s/week06/homework/neil_week06/)
