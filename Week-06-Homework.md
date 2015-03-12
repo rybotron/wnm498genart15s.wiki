@@ -29,4 +29,3 @@ Lastly, add color to your elements and background that fit mood and vibe of the 
 * [Neil's Electric Sun](http://rybotron.github.io/wnm498genart15s/week06/homework/neil_week06/)
 * [Hannah's Visuals](http://rybotron.github.io/wnm498genart15s/week06/homework/smith_week06/)
 * [Arie's Geometry Practice](http://rybotron.github.io/wnm498genart15s/week06/homework/arie_week6/)
-* [Kelly Kim] (http://rybotron.github.io/wnm498genart15s/week06/homework/kelly_week06/)
