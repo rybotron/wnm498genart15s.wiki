@@ -35,7 +35,7 @@ The sun is shining, the flowers are blooming, snow is melting and it’s dayligh
 ## Submission Guidelines for Part 1 of 2
 * Your written story
 * UX flow
-* Task list
+* Schedule & Task list
 * Create your github repo and github io branch and share with your partner
 * Create a readme.md with
  * Who it was created by
@@ -47,4 +47,4 @@ The sun is shining, the flowers are blooming, snow is melting and it’s dayligh
 * Start coding!
 
 ## Homework Links
-* 
+* Add the link to your repo here.
