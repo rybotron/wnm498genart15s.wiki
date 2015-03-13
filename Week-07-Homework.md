@@ -26,6 +26,7 @@ The sun is shining, the flowers are blooming, snow is melting and it’s dayligh
   * dat.GUI
   * tween.js
   * two.js
+  * paper.js
   * other libraries you would like to try!
 
 ### 5. Upload it to github:
