@@ -31,7 +31,7 @@ The sun is shining, the flowers are blooming, snow is melting and it’s dayligh
 
 ### 5. Upload it to github:
  * Create a repo for your project that both you and your partner commit to and work from
- * Create a github IO branch to host the file
+ * Create a github gh-pages branch to host the file
 
 ## Submission Guidelines for Part 1 of 2
 * Your written story
