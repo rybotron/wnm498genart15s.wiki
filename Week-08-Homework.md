@@ -15,8 +15,8 @@ The sun is shining, the flowers are blooming, snow is melting and it’s dayligh
  * Update and complete your readme.md
  * Commit to a gh-pages branch to host the project
 
-## Submission Guidelines for Part 3 of 3
-* All of the tasks from Part 1 & 2
+## Submission Guidelines for Part 2 of 2
+* All of the tasks from Part 1
 * Coded and finished piece committed to Github
 
 ## Homework Links
