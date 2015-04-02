@@ -20,4 +20,4 @@ The sun is shining, the flowers are blooming, snow is melting and it’s dayligh
 * Coded and finished piece committed to Github
 
 ## Homework Links
-* Links here!
+* Neil,Kelly and Arie's group - [Ice Age Seasons](http://neilliner.github.io/seasons/) (Safari Only)
