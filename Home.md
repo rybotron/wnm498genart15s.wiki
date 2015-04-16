@@ -9,8 +9,9 @@
 * [Week 06 Notes](https://github.com/rybotron/wnm498genart15s/wiki/Week-06-Notes)
 * [Week 07 Notes](https://github.com/rybotron/wnm498genart15s/wiki/Week-07-Notes)
 * [Week 08 Notes](https://github.com/rybotron/wnm498genart15s/wiki/Week-08-Notes)
-* [Week 09 Notes](https://github.com/rybotron/wnm498genart15s/wiki/Week-09-Noes)
+* [Week 09 Notes](https://github.com/rybotron/wnm498genart15s/wiki/Week-09-Notes)
 * Week 10 Notes: No Class!
+* [Week 11 Notes](https://github.com/rybotron/wnm498genart15s/wiki/Week-11-Notes)
 
 ### Homework
 * [Week 01 Homework](https://github.com/rybotron/wnm498genart15s/wiki/Week-01-Homework)
