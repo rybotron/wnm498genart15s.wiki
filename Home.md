@@ -21,5 +21,5 @@
 * [Week 07 Homework](https://github.com/rybotron/wnm498genart15s/wiki/Week-07-Homework)
 * [Week 08 Homework](https://github.com/rybotron/wnm498genart15s/wiki/Week-08-Homework)
 * [Week 09 Homework](https://github.com/rybotron/wnm498genart15s/wiki/Week-09-Homework)
-* [Week 10 Homework] No Class!
+* Week 10 Homework No Class!
 * [Week 11 Homework](https://github.com/rybotron/wnm498genart15s/wiki/Week-11-Homework)
