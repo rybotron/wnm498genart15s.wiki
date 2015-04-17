@@ -62,3 +62,6 @@ loader.load( 'file.obj', function ( object ) {
 * [Kick with Chrome](https://kickwithchrome.withgoogle.com/en-US/#/)
 * [Racer](https://www.chrome.com/racer)
 
+
+### Web Audio API & Drag and Drop
+* [web audio](http://rybotron.com/webaudio/)
