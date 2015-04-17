@@ -65,3 +65,4 @@ loader.load( 'file.obj', function ( object ) {
 
 ### Web Audio API & Drag and Drop
 * [web audio](http://rybotron.com/webaudio/)
+* [Buzz Web Audio Library](http://buzz.jaysalvat.com/)
