@@ -38,7 +38,8 @@ Combine your team's ideas from your research and create a project overview / sta
  * Include any links to libraries you use as well as pieces you were inspired by.
 
 ### 3. Production Schedule
-Create a detailed week by week production schedule with tasks assigned to each member of your group. 
+* Create a detailed week by week production schedule with tasks assigned to each member of your group. 
+* Use Github Issues to track your Todo's and chat with your team.
 
 ### 4. CODE!
 * Pseudo code out each object, method, functions, and tasks of your code.
