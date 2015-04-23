@@ -59,3 +59,4 @@ Next week you will share your definitions of completion, preliminary research, a
 
 ## Links
 * [David's](http://rybotron.github.io/wnm498genart15s/week11/homework/David_week11.pdf)
+* [Hannah Completion](http://rybotron.github.io/wnm498genart15s/week11/homework/smith_week11.pdf)
