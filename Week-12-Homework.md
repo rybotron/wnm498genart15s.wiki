@@ -70,3 +70,5 @@ star[0].twinkle = true;
  * [Overview](https://github.com/djambo/theorbitalisproject/wiki/Completion)
  * [UX-Flow](https://github.com/djambo/theorbitalisproject/wiki/UX-flow)
 
+Link to our repo:
+* [Mandala](https://github.com/neilliner/Completion)
